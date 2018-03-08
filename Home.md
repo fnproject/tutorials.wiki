@@ -1,4 +1,4 @@
-### Streamlining Docs (Todo List):
+### Streamlining Tutorials (Todo List):
 1. Change this tutorial (http://fnproject.io/tutorials/Introduction/) to use `fn init --runtime go` 
 (In progress ... https://github.com/fnproject/tutorials/pull/41)
 2. Make a version of that tutorial in every language we support - go, python, node, Java, ruby and Docker
