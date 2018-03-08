@@ -3,7 +3,7 @@
 (In progress ... https://github.com/fnproject/tutorials/pull/41)
 2. Make a version of that tutorial in every language we support - go, python, node, Java, ruby and Docker
 3. Ideally we could use the same tutorial with a language selector but that might be too much to ask
-4. Document inconsistencies in experience i.e. if an `fn init` doesn’t give us the right set of files, raise that as an issue and document. Right now it’s inconsistent across the board. And we need this fixed over the next few weeks. 
+4. Make sure we’re consistent with the input format (json), usage of FDK’s in boilerplate gen, etc. Document inconsistencies in experience i.e. if an `fn init` doesn’t give us the right set of files, raise that as an issue and document. Right now it’s inconsistent across the board. And we need this fixed over the next few weeks. 
 5. We need to make sure no breaking changes are introduced, so having a CI pipeline to test each tutorial would be a big win. Need a way for each tutorials workflow to be tested in CI across multiple different platforms
 on multiple platforms
 6. Move them to kata coda
