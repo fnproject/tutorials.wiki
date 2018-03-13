@@ -14,3 +14,4 @@ on multiple platforms
 6. Move them to kata coda
 7. Move samples from fn/examples to tutorials
 8. Prometheus config yaml file and graphana dashboard json files are stored under "examples". These are not examples, they should be take out of examples and placed under fn/metrics (or monitoring or something else that is not examples)
+9. Fn architecture overview (doc)
