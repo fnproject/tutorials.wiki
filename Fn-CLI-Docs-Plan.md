@@ -4,21 +4,21 @@ This document defines the curent plans for the CLI documentation developed by fo
 ## CLI Documentation Structure
 The CLI Documentation will be composed of three parts.
 
-1. Fn CLI Help Text Reference
-2. Fn CLI How-to
-3. Fn Command Reference
+1. Fn CLI Help Text Reference (LA)
+2. Fn CLI How-to (LA)
+3. Fn Command Reference (TBD)
 
 ### Fn CLI Help Text Reference
-These Markdown documents will be built from the text ouput of the Fn CLI. Each content page will corresponding with the output from a CLI command  So for example, each of the following pages would be examples:
+These Markdown documents will be built from the text ouput of the Fn CLI. Each content page will correspond with the output from a CLI command  So for example, each of the following pages would be examples:
 
 * fn --help
 * fn init --help
 * fn call --help
 * and so on.
 
-The pages will follow the same structure as the CLI commands. The Fn output will at the top. A folder for each category of commands. Then there will be a folder for each sub-command.
+The pages will follow the same structure as the CLI commands. The Fn command output will at the top of the tree. Commands and subcommands will be linked from here.
 
-The Markdown documents will be built using a Ruby or another kind of script. This is necessary so the building of the pages can be automated and update with each new version of the Fn CLI client.
+The Markdown documents will be built using a tool or a Ruby Script or another kind of script. This is necessary so the building of the pages can be automated and update with each new version of the Fn CLI client.
 
 ### Fn CLI How-to
 These Markdown documents will focus on realistic usage examples. The focus will be on tasks and getting things done.
