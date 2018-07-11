@@ -31,7 +31,7 @@ If we decide we need a detailed command reference, this set of documents would b
 # CLI How-to Outline
 The How-to The CLI how-to documentation is organized by tasks. 
 
-## Develop Apps with Fn
+## Create Apps with Fn
 
 ###  Prepare to use Fn and Fn Environment variables
 * Set FN_REGISTRY
