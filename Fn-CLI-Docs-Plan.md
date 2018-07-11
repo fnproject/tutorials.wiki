@@ -44,7 +44,7 @@ The How-to The CLI how-to documentation is organized by tasks.
     * Env var changes required
 * fn stop
 
-#### Create a Function
+### Create a Function
 * fn init and all development commands
 * fn run
 
