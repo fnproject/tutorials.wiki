@@ -1,7 +1,7 @@
 # Fn Documentation Plan 2018
 
 ## Fn Documenation Overview
-Here is a brief overview of the documentation assets we will create for our documentation.
+Here is a brief overview of the **documentation assets** we will create for our documentation.
 
 * Tutorials [/tutorials](https://github.com/fnproject/tutorials)
     * Quickstart Tutorials (Beginner)
@@ -46,6 +46,8 @@ If you are a developer using Fn through the API, this section is for you.
 
 ## Developer Guide
 ### Getting Started
+* [Introduction to Fn (New)](#)
+    * Brief conceptual overview with sample use cases
 * [Quickstart](https://github.com/fnproject/fn#quickstart)
 * [Function file](https://github.com/fnproject/fn/blob/master/docs/developers/function-file.md)
 * [FDKs](https://github.com/fnproject/fn/blob/master/docs/developers/fdks.md)
