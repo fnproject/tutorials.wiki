@@ -31,28 +31,18 @@ If we decide we need a detailed command reference, this set of documents would b
 # CLI How-to Outline
 The How-to The CLI how-to documentation is organized by tasks. 
 
-## Create Apps with Fn
-
-###  Prepare to use Fn and Fn Environment variables
-* Set FN_REGISTRY
-* Set FN_API_URL
-* Using help and CLI
-
+## Deploy Apps with Fn
 ###  Start an Fn Server
 * fn start
 * fn start on different port
     * Env var changes required
 * fn stop
 
-### Create a Function
+###  Deploy a Function
 * fn init and all development commands
 * fn run
-
-###  Deploy a Function
 * Deploy and Create an App locally
 * Deploy with Docker Hub 
-
-### Call a Function
 * Call deployed function
 
 ### Other Development Commands
@@ -60,14 +50,19 @@ The How-to The CLI how-to documentation is organized by tasks.
 
 
 ## Manage Apps with Fn
-
-### List Fn Details
+### Monitor Fn Apps
 * List apps, routes, calls
 
-### Manage Fn Objects
+### Manage Fn Apps
 * Create, delete, update
 
-### Manage Fn Configuration
+## Manage Fn Configuration
+###  Prepare to use Fn and Fn Environment variables
+* Set FN_REGISTRY
+* Set FN_API_URL
+* Using help and CLI
+
+### Manage Contexts
 * Create a context
 * Set up multiple contexts
 * Switch contexts
