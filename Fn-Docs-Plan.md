@@ -1,6 +1,6 @@
 # Fn Documentation Plan 2018
 
-## Fn Documenation Overview
+## Fn Documentation Scope
 Here is a brief overview of the **documentation assets** we will create for our documentation.
 
 * Tutorials [/tutorials](https://github.com/fnproject/tutorials)
@@ -8,48 +8,38 @@ Here is a brief overview of the **documentation assets** we will create for our 
         * Current Hello world tutorials: Go, Java, Node.js, Python, Ruby
         * Other beginner level tutorials
     * Tutorials (Intermediate to Advanced)
+        * Database
         * Flow
         * Grafana/Prometheus
-    * MOOCs (TBD after GA)
-        * Free online classes
-        * Can be offered with instructor or stand alone
-        * Question: Do we do open source MOOC? Or link to product specific MOOCs?
 * Docs (/docs)
     * Developer Guide - (Concepts) 
     * Operators Guide
     * CLI Guide
-        * Reference
-            * Initially, text output from cli help
-            * Converted into Markdown
-            * Links to How-to guide
-            * Long-term - Generated directly from metadata included with code.
-        * How-to Guide
-            * Usage example of key concepts
-                * Start/stop Server
-                * Contexts
-                * Application Management
+        * Reference (Help Text for each command. Links to How-tos)
+            * Automatically generated
+        * How-to Guide (Usage example of key commands and concepts)
     * API Guide
         * Point too existing service.
 * Samples (/samples)
     * Code samples created by community
     * Source Code + Guidance
-        * Highly Commented Code
-        * Write up of key points
-        * Should not accept code without some sort of built in commentary.
 * Videos (YouTube)
-    * Comment: Cloud traffic for videos has been very low compared to tutorials.
-    * Intro to Fn Video
     * Links to public talks
+* MOOCs (TBD)
+    * Free online classes
+    * Can be offered with instructor or stand alone
+    * Question: Do we do open source MOOC? Or link to product specific MOOCs by vendors?
 
-# Fn Current Documentation
+
+# Fn Current and Planned Documentation
 If you are a developer using Fn through the API, this section is for you.
 
 ## Developer Guide
 ### Getting Started
-* [Introduction to Fn (New)](#)
+* [Introduction to Fn (New)
     * Brief conceptual overview with sample use cases
 * [Quickstart](https://github.com/fnproject/fn#quickstart)
-* [Function file](https://github.com/fnproject/fn/blob/master/docs/developers/function-file.md)
+* [Function file](https://github.com/fnproject/fn/blob/master/docs/developers/func-file.md)
 * [FDKs](https://github.com/fnproject/fn/blob/master/docs/developers/fdks.md)
 * [Config Vars for Functions](https://github.com/fnproject/fn/blob/master/docs/developers/configs.md)
 * [Hot functions](https://github.com/fnproject/fn/blob/master/docs/developers/hot-functions.md)
@@ -96,65 +86,8 @@ If you are working on the Fn Project, want to work on it or are creating extensi
 * [Writing Extensions](https://github.com/fnproject/fn/blob/master/docs/contributors/extensions.md)
 * [Using Annotations](https://github.com/fnproject/fn/blob/master/docs/contributors/annotations.md)
 
+## CLI Docs
+* Reference Guide (new)
+* How-to Guides (new)
 
-
-# Competitor Links
-## Microsoft Azure
-* [Landing Page](https://docs.microsoft.com/en-us/azure/azure-functions/)
-
-## Documentation Main Topic Areas
-* Quickstart Tutorials
-* Tutorials
-* Samples
-* Concepts
-* Languages
-* How-to Guides
-* Reference (API Guides)
-    * Azure CLI
-        * Reference Guide - TOC Commands Alphabetically
-        * Reference Guide - TOC By Topic
-
-## AWS Lambda
-* [Landing Page](https://aws.amazon.com/documentation/lambda/?id=docs_gateway)
-* [Developer Guide](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
-    * This is their main chunck of content.
-
-### Documentation Main Topic Areas
-* Starter Tutorials (Getting Started + Lambda Functions)
-* Use Cases (Use with other Amazon products)
-* Various tutorials
-    * Deploying
-    * Monitoring
-    * Administering
-* API Reference
-* Document History (Release Notes)
-* Glossary
-
-
-## Google Cloud Functions
-* [Docs and Code Samples - Docs Landing Page](https://cloud.google.com/functions/getting-started/)
-* [Documentation](https://cloud.google.com/functions/docs/)
-
-### Landing Page
-* Quickstarts
-    * Hello World UI
-    * Hellowo World Command Line
-* Intro Videos (YouTube)
-    * Trigger Intro (4 min)
-    * Build a function in Node.js (1 min)
-
-### Documentation Main Topic Areas
-* Quickstart Tutorials
-    * Hello World series
-* Tutorials
-    * Specific Program use case examples
-* Concepts
-    * Overview of service concepts
-    * Goes with next section
-* How-to Guides
-    * Essentially a developer guide
-* APIs and References
-    * Command line Reference
-    * API Reference
-* Resources
 
